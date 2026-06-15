@@ -1,0 +1,10 @@
+.uploadCard {
+  background: #111827;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.fileName {
+  font-size: 12px;
+  color: #9ca3af;
+}
